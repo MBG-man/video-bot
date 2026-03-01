@@ -1,0 +1,26 @@
+{
+  "categories": [
+    {
+      "name": "Forex",
+      "items": [
+        {
+          "id": "1772375486027",
+          "title": "My Video Title",
+          "type": "video",
+          "file_id": "BAACAgQAAxkBAAM7aaRNvZitNsaSBcs4PAiO8ZYdq_MAAvkbAALLcilRBPq8-cwotRA6BA"
+        }
+      ]
+    },
+    {
+      "name": "Crypto",
+      "items": [
+        {
+          "id": "1772378238335",
+          "title": "money it",
+          "type": "video",
+          "file_id": "BAACAgQAAxkBAANMaaRYfeT7DCfq4fVN4f2MXiSTD4YAAgEcAALLcilRUerNIfH8QfU6BA"
+        }
+      ]
+    }
+  ]
+}
