@@ -343,3 +343,13 @@ console.log("✅ Bot running...");
 
 process.once("SIGINT", () => bot.stop("SIGINT"));
 process.once("SIGTERM", () => bot.stop("SIGTERM"));
+
+import express from "express";
+
+const app = express();
+const PORT = process.env.PORT || 3000;
+
+app.get("/", (req, res) => res.send("OK"));
+app.get("/health", (req, res) => res.json({ status: "ok" }));
+
+app.listen(PORT, () => console.log("HTTP server listening on", PORT));
